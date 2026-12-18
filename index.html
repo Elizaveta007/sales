@@ -62,494 +62,117 @@ h1,h2,h3,p{margin-top:0}h1{font:700 clamp(32px,4vw,48px)/1.08 'Playfair Display'
   .answer { padding: 15px; }
 }
 </style>
+  
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;500;600;700;800&family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
 
 <style>
-@import url('https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700;800&display=swap');
-
 :root {
-  --ink: #172b55;
-  --muted: #7888a5;
-  --paper: #f7f9ff;
-  --paper2: #edf2ff;
-  --blue: #1749d8;
-  --blue2: #e8efff;
-  --orange: #ffb629;
-  --green: #159b70;
-  --red: #df5d58;
-  --line: #dfe7f6;
-  --shadow: 0 16px 42px rgba(27,65,145,.09);
-}
-
-body {
-  font-family: 'Onest', sans-serif !important;
-  font-size: 15px !important;
-  background: #edf2ff !important;
-  color: #172b55 !important;
-}
-
-.shell { background: #f8faff !important; }
-
-.sidebar {
-  background: #fff !important;
-  border-color: #e2eafa !important;
-}
-
-.brand b { font-size: 17px !important; }
-
-.brand small { font-size: 12px !important; }
-
-.nav button {
-  font-size: 14px !important;
-  padding: 14px !important;
-  border-radius: 14px !important;
-}
-
-.nav button.active {
-  background: #e8efff !important;
-  color: #1749d8 !important;
-  box-shadow: inset 3px 0 #1749d8;
-}
-
-main { padding: 32px 42px 55px !important; }
-
-h1, .hero h1 {
-  font-family: 'Onest', sans-serif !important;
-  font-size: clamp(36px, 4vw, 55px) !important;
-  font-weight: 800 !important;
-  line-height: 1.12 !important;
-  letter-spacing: -1.7px !important;
-  color: #142d68 !important;
-}
-
-h2, .question-card h2 {
-  font-family: 'Onest', sans-serif !important;
-  font-size: 29px !important;
-  font-weight: 800 !important;
-  line-height: 1.3 !important;
-  color: #193575 !important;
-}
-
-h3 {
-  font-family: 'Onest', sans-serif !important;
-  font-size: 18px !important;
-  font-weight: 800 !important;
-}
-
-.lead {
-  font-size: 16px !important;
-  line-height: 1.8 !important;
-  color: #647594 !important;
-}
-
-.hero {
-  background: linear-gradient(120deg,#e4edff,#f1f5ff 65%,#fff4dc) !important;
-  border: 1px solid #dce6fb !important;
-  border-radius: 28px !important;
-  padding: 44px !important;
-  box-shadow: 0 18px 45px rgba(30,65,140,.10) !important;
-}
-
-.stat, .panel, .module {
-  background: #fff !important;
-  border: 1px solid #e1e9f7 !important;
-  border-radius: 21px !important;
-  box-shadow: 0 8px 25px rgba(30,64,130,.06) !important;
-}
-
-.stat strong {
-  font-size: 32px !important;
-  font-weight: 800 !important;
-  color: #1749d8 !important;
-}
-
-.stat small, .module p {
-  font-size: 13px !important;
-  line-height: 1.7 !important;
-}
-
-.module {
-  padding: 22px !important;
-  transition: .25s ease !important;
-}
-
-.module:hover {
-  transform: translateY(-5px) !important;
-  border-color: #b9cdf8 !important;
-  box-shadow: 0 18px 35px rgba(29,69,157,.12) !important;
-}
-
-.btn {
-  font-family: 'Onest', sans-serif !important;
-  font-size: 14px !important;
-  font-weight: 800 !important;
-  padding: 14px 21px !important;
-  border-radius: 14px !important;
-}
-
-.primary {
-  background: linear-gradient(135deg,#2459ed,#123bb8) !important;
-  box-shadow: 0 8px 20px rgba(23,73,216,.25) !important;
-}
-
-.primary:hover {
-  transform: translateY(-3px) !important;
-  box-shadow: 0 13px 26px rgba(23,73,216,.3) !important;
-}
-
-.orange {
-  background: linear-gradient(135deg,#ffd05a,#f2a817) !important;
-  color: #493000 !important;
-}
-
-.question-card {
-  background: #fff !important;
-  border: 1px solid #e1e9f8 !important;
-  border-radius: 26px !important;
-  padding: 34px !important;
-  box-shadow: 0 18px 45px rgba(28,63,137,.09) !important;
-}
-
-.scenario {
-  background: #f0f5ff !important;
-  border-left: 4px solid #ffb629 !important;
-  border-radius: 0 15px 15px 0 !important;
-  padding: 20px !important;
-  font-size: 15px !important;
-  line-height: 1.8 !important;
-}
-
-.answer {
-  background: #fff !important;
-  border: 1.5px solid #dfe7f6 !important;
-  border-radius: 16px !important;
-  padding: 17px 19px !important;
-  font-size: 14px !important;
-  line-height: 1.7 !important;
-}
-
-.answer:hover:not(:disabled) {
-  border-color: #8ba9f3 !important;
-  background: #f7f9ff !important;
-  transform: translateY(-2px) !important;
-}
-
-.answer.correct {
-  background: #edfaf4 !important;
-  border-color: #5ac49a !important;
-}
-
-.answer.wrong {
-  background: #fff2ef !important;
-  border-color: #ed9b91 !important;
-}
-
-.paper-note {
-  background: #fff8e9 !important;
-  border-color: #f5e4bd !important;
-  border-radius: 17px !important;
-  font-size: 13px !important;
-  line-height: 1.8 !important;
-}
-
-.progress-track {
-  height: 10px !important;
-  background: #e8eef9 !important;
-}
-
-.progress-fill {
-  background: linear-gradient(90deg,#1749d8,#78a1ff) !important;
-}
-
-button { font-family: 'Onest', sans-serif !important; }
-
-
-.panel,
-.module,
-.question-card,
-.level,
-.upload,
-.paper-note,
-.exercise-wrap {
-  background: var(--paper) !important;
-  border: 1px solid var(--line) !important;
-  border-radius: 22px !important;
-  box-shadow: 0 7px 22px rgba(125,75,38,.055) !important;
-}
-
-.stat {
-  padding: 20px !important;
-}
-
-.stat strong {
-  font-size: 30px !important;
-  color: var(--orange-dark) !important;
-}
-
-.stat span,
-.module p,
-.small {
-  color: var(--muted) !important;
-}
-
-.module {
-  padding: 21px !important;
-  transition: transform .2s, box-shadow .2s !important;
-}
-
-.module:hover {
-  transform: translateY(-4px) !important;
-  box-shadow: var(--shadow) !important;
-}
-
-.module p {
-  font-size: 14px !important;
-  line-height: 1.6 !important;
-}
-
-/* Выделенные заметки */
-
-.paper-note {
-  background: #FFF0DC !important;
-  border-color: #F5D6B7 !important;
-  color: #76543D !important;
-  padding: 18px !important;
-}
-
-/* Прогресс */
-
-.progress-track {
-  background: #F6E8D9 !important;
-  border-radius: 99px !important;
-  height: 11px !important;
-  overflow: hidden !important;
-}
-
-.progress-fill {
-  background: linear-gradient(
-    90deg,
-    #F47B35,
-    #FFC45C
-  ) !important;
-
-  border-radius: 99px !important;
-}
-
-/* Тренажёры */
-
-.exercise-wrap {
-  padding: 22px !important;
-}
-
-.exercise-top {
-  color: var(--orange-dark) !important;
-  font-weight: 900 !important;
-}
-
-.question-card {
-  padding: 24px !important;
-}
-
-.scenario {
-  background: #FFF1E2 !important;
-  border: 1px solid #F4D8BD !important;
-  border-radius: 18px !important;
-  padding: 18px !important;
-  line-height: 1.65 !important;
-}
-
-.task {
-  font-weight: 900 !important;
-  color: var(--ink) !important;
-}
-
-.answers {
-  gap: 11px !important;
-}
-
-.answer {
-  background: #FFFDF9 !important;
-  border: 1.5px solid #EFDFD0 !important;
-  border-radius: 16px !important;
-  color: var(--ink) !important;
-  padding: 15px !important;
-  font-size: 14px !important;
-  line-height: 1.5 !important;
-  transition: .18s ease !important;
-}
-
-.answer:hover {
-  transform: translateY(-2px) !important;
-  border-color: #F4A36D !important;
-  background: #FFF7ED !important;
-}
-
-.letter {
-  background: #FFE5CB !important;
-  color: #A94E20 !important;
-  border-radius: 10px !important;
-  font-weight: 900 !important;
-}
-
-.feedback {
-  border-radius: 16px !important;
-  padding: 16px !important;
-}
-
-/* Цветные уровни */
-
-.level {
-  padding: 18px !important;
-}
-
-.level:nth-child(3n+1) {
-  background: #FFF0DF !important;
-}
-
-.level:nth-child(3n+2) {
-  background: #EEF4E4 !important;
-}
-
-.level:nth-child(3n) {
-  background: #E8F4F0 !important;
-}
-
-/* Администрирование */
-
-.admin-grid {
-  gap: 16px !important;
-}
-
-.upload {
-  padding: 20px !important;
-  border-style: dashed !important;
-}
-
-/* Поля ввода */
-
-input,
-textarea,
-select {
-  font: inherit !important;
-  border-radius: 13px !important;
-  border: 1px solid #E9D7C6 !important;
-  background: #FFFDF9 !important;
-  color: var(--ink) !important;
-  padding: 12px !important;
-}
-
-button:focus-visible,
-input:focus-visible,
-textarea:focus-visible,
-select:focus-visible {
-  outline: 3px solid #FFC45C !important;
-  outline-offset: 3px !important;
-}
-
-.toast {
-  background: #493326 !important;
-  color: white !important;
-  border-radius: 14px !important;
-}
-
-/* Адаптация для телефона */
-
-@media (max-width: 850px) {
-  .shell {
-    padding: 10px !important;
-    gap: 10px !important;
-  }
-
-  .sidebar {
-    border-radius: 19px !important;
-  }
-
-  .hero {
-    border-radius: 22px !important;
-  }
-
-  h1 {
-    font-size: 34px !important;
-  }
-}
-</style>
-
-<style>
-@import url('https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;500;600;700;800&family=Quicksand:wght@400;500;600;700&display=swap');
-
-:root {
-  --bg: #FFF5E9;
-  --paper: #FFFEFC;
   --ink: #573B2C;
   --muted: #92715D;
+  --paper: #FFFEFC;
+  --paper2: #FFF5E9;
+  --blue: #78BDF5;
+  --blue2: #EAF5FF;
   --orange: #FF792F;
-  --mango: #FFD34F;
-  --strawberry: #FF7895;
-  --peach: #FFB58D;
-  --pistachio: #B8DB75;
-  --mint: #55CDB5;
-  --lavender: #B69AF5;
-  --blueberry: #78BDF5;
+  --orange-dark: #D95D20;
+  --green: #55CDB5;
+  --red: #FF7895;
   --line: #F3DDCA;
+  --shadow: 0 12px 32px rgba(125,75,38,.09);
 }
 
 html, body {
   font-family: 'Quicksand', sans-serif !important;
-  background: var(--bg) !important;
-  color: var(--ink) !important;
+  background: #FFF5E9 !important;
+  color: #573B2C !important;
 }
 
-body * {
+h1, h2, h3, h4 {
+  font-family: 'Baloo 2', sans-serif !important;
+  font-weight: 700 !important;
+  letter-spacing: 0 !important;
+}
+
+p, span, label, input, textarea, select {
   font-family: 'Quicksand', sans-serif !important;
 }
 
-h1, h2, h3, h4, h5,
-.brand, .nav-label,
-.stat strong, .level strong {
-  font-family: 'Baloo 2', sans-serif !important;
-  font-weight: 700 !important;
+.shell {
+  background: #FFFEFC !important;
 }
 
-body {
-  background:
-    radial-gradient(circle at 5% 5%, #FFE4CE 0, transparent 25%),
-    radial-gradient(circle at 95% 10%, #F8E5FF 0, transparent 22%),
-    var(--bg) !important;
+.sidebar {
+  background: #FFF0DF !important;
+  border-color: #F3DDCA !important;
+}
+
+.nav button.active {
+  background: #FFE2CC !important;
+  color: #D95D20 !important;
+  box-shadow: inset 3px 0 #FF792F !important;
+}
+
+.hero {
+  background: linear-gradient(120deg, #FFE0C8, #FFF1D0 60%, #FBE2ED) !important;
+  border-color: #F5D5BE !important;
+}
+
+.panel, .module, .stat, .question-card,
+.level, .upload, .paper-note, .exercise-wrap {
+  background: #FFFEFC !important;
+  border-color: #F3DDCA !important;
+  box-shadow: var(--shadow) !important;
+}
+
+.primary {
+  background: linear-gradient(135deg, #FF792F, #FF9B48) !important;
+  color: white !important;
+}
+
+.orange {
+  background: #FFD34F !important;
+  color: #573B2C !important;
+}
+
+.answer {
+  font-family: 'Quicksand', sans-serif !important;
+  line-height: 1.6 !important;
+}
+
+.answer.correct {
+  background: #E9F8EF !important;
+  border-color: #55CDB5 !important;
+}
+
+.answer.wrong {
+  background: #FFF0F0 !important;
+  border-color: #FF7895 !important;
+}
+
+.progress-track {
+  background: #F6E8D9 !important;
+}
+
+.progress-fill {
+  background: linear-gradient(90deg, #FF792F, #FFD34F) !important;
 }
 
 button {
   font-family: 'Quicksand', sans-serif !important;
   font-weight: 700 !important;
-  transition: transform .2s ease, box-shadow .2s ease, filter .2s ease !important;
+  transition: transform .2s ease, box-shadow .2s ease !important;
 }
 
 button:hover {
   transform: translateY(-2px);
-  filter: brightness(1.03);
 }
 
 button:active {
-  transform: scale(.97);
+  transform: scale(.98);
 }
-
-.card, .panel, .stat, .level,
-[class*="card"], [class*="panel"] {
-  border-radius: 20px !important;
-}
-
-input, textarea, select {
-  font-family: 'Quicksand', sans-serif !important;
-  border-radius: 12px !important;
-}
-
-a {
-  color: var(--orange);
-}
-
-::selection {
-  background: var(--mango);
-  color: var(--ink);
-}
-</style>  
+</style>
 </head>
 <body>
 <div class="shell">
