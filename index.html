@@ -472,6 +472,84 @@ select:focus-visible {
   }
 }
 </style>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;500;600;700;800&family=Quicksand:wght@400;500;600;700&display=swap');
+
+:root {
+  --bg: #FFF5E9;
+  --paper: #FFFEFC;
+  --ink: #573B2C;
+  --muted: #92715D;
+  --orange: #FF792F;
+  --mango: #FFD34F;
+  --strawberry: #FF7895;
+  --peach: #FFB58D;
+  --pistachio: #B8DB75;
+  --mint: #55CDB5;
+  --lavender: #B69AF5;
+  --blueberry: #78BDF5;
+  --line: #F3DDCA;
+}
+
+html, body {
+  font-family: 'Quicksand', sans-serif !important;
+  background: var(--bg) !important;
+  color: var(--ink) !important;
+}
+
+body * {
+  font-family: 'Quicksand', sans-serif !important;
+}
+
+h1, h2, h3, h4, h5,
+.brand, .nav-label,
+.stat strong, .level strong {
+  font-family: 'Baloo 2', sans-serif !important;
+  font-weight: 700 !important;
+}
+
+body {
+  background:
+    radial-gradient(circle at 5% 5%, #FFE4CE 0, transparent 25%),
+    radial-gradient(circle at 95% 10%, #F8E5FF 0, transparent 22%),
+    var(--bg) !important;
+}
+
+button {
+  font-family: 'Quicksand', sans-serif !important;
+  font-weight: 700 !important;
+  transition: transform .2s ease, box-shadow .2s ease, filter .2s ease !important;
+}
+
+button:hover {
+  transform: translateY(-2px);
+  filter: brightness(1.03);
+}
+
+button:active {
+  transform: scale(.97);
+}
+
+.card, .panel, .stat, .level,
+[class*="card"], [class*="panel"] {
+  border-radius: 20px !important;
+}
+
+input, textarea, select {
+  font-family: 'Quicksand', sans-serif !important;
+  border-radius: 12px !important;
+}
+
+a {
+  color: var(--orange);
+}
+
+::selection {
+  background: var(--mango);
+  color: var(--ink);
+}
+</style>  
 </head>
 <body>
 <div class="shell">
